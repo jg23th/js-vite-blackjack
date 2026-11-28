@@ -8,6 +8,7 @@ Juego clásico de Blackjack (21) desarrollado con JavaScript moderno (ES6+), emp
 * **Vite** — Entorno de desarrollo rápido y empaquetador.
 * **Bootstrap 5** — Diseño responsivo y estilos de botones/contenedores.
 * **Underscore.js** — Utilidad `_.shuffle()` para barajar el mazo de cartas de forma aleatoria.
+* abrir proyecto npm run dev
 
 ## 📂 Estructura del proyecto
 
